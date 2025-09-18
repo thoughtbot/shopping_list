@@ -1,0 +1,37 @@
+json.chartData do 
+  json.uv do
+    json.values [
+      { x: 'Page A', y: 4000 },
+      { x: 'Page B', y: 3000 },
+      { x: 'Page C', y: 2000 },
+      { x: 'Page D', y: 2780 },
+      { x: 'Page E', y: 1890 },
+      { x: 'Page F', y: 2390 },
+      { x: 'Page G', y: 3490 },
+    ]
+  end
+
+  json.pv do 
+    json.values [
+      { x: 'Page A', y: 2400 },
+      { x: 'Page B', y: 1398 },
+      { x: 'Page C', y: 9800 },
+      { x: 'Page D', y: 3908 },
+      { x: 'Page E', y: 4800 },
+      { x: 'Page F', y: 3800 },
+      { x: 'Page G', y: 4300 },
+    ];
+  end
+
+  json.amt do
+    json.values [
+      { x: 'Page A', y: 2400 },
+      { x: 'Page B', y: 2210 },
+      { x: 'Page C', y: 2290 },
+      { x: 'Page D', y: 2000 },
+      { x: 'Page E', y: 2181 },
+      { x: 'Page F', y: 2500 },
+      { x: 'Page G', y: 2100 },
+    ]
+  end
+end
