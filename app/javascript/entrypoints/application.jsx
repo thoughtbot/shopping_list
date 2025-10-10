@@ -1,9 +1,9 @@
 import React from "react"
 import { createRoot } from "react-dom/client"
 import { Application } from "@thoughtbot/superglue"
-import { buildVisitAndRemote } from "./application_visit"
-import { pageIdentifierToPageComponent } from "./page_to_page_mapping"
-import { store } from "./store"
+import { buildVisitAndRemote } from "../application_visit"
+import { pageIdentifierToPageComponent } from "../page_to_page_mapping"
+import { store } from "../store"
 
 if (typeof window !== "undefined" && window.SUPERGLUE_INITIAL_PAGE_STATE) {
   document.addEventListener("DOMContentLoaded", function() {

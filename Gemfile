@@ -59,3 +59,4 @@ group :test do
 end
 
 gem "superglue", path: "../superglue_rails"
+gem 'vite_rails'
