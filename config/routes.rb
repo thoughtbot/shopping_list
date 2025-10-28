@@ -3,4 +3,5 @@ Rails.application.routes.draw do
   resource :shopping_list, only: [:show]
   resources :items, only: [:show, :create, :update]
   resources :charts, only: [:index]
+  resources :posts, only: [:index]
 end
